@@ -1,0 +1,35 @@
+{
+  "name": "@samuelcarrubba/create-mern-starter",
+  "version": "1.0.0",
+  "description": "Scaffold MERN starter con MUI, Redux Toolkit Query, Docker e Nginx",
+  "main": "index.js",
+  "bin": {
+    "create-mern-starter": "bin/create-mern-starter.js"
+  },
+  "files": [
+    "bin",
+    "template"
+  ],
+  "scripts": {
+    "test": "node bin/create-mern-starter.js test-app"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "mui",
+    "redux-toolkit",
+    "rtk-query",
+    "docker",
+    "nginx",
+    "scaffold",
+    "starter",
+    "template"
+  ],
+  "author": "Samuel Carrubba",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

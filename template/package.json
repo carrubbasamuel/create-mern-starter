@@ -1,0 +1,30 @@
+{
+  "name": "mern-starter",
+  "version": "1.0.0",
+  "description": "MERN stack starter con MUI, Redux Toolkit Query, Docker e Nginx",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "install:all": "npm install"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "mui",
+    "rtk-query",
+    "docker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
