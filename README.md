@@ -5,14 +5,16 @@ Scaffold per progetti MERN con React, Vite, Material UI, Redux Toolkit Query, Ex
 ## Uso
 
 ```bash
-npx create-mern-starter nome-progetto
+npx @samuelcarrubba/create-mern-starter nome-progetto
 ```
 
 oppure
 
 ```bash
-npm create mern-starter nome-progetto
+npm create @samuelcarrubba/mern-starter nome-progetto
 ```
+
+> **Nota:** il pacchetto `create-mern-starter` senza scope è già esistente su npm (di un altro autore). Per usare questo template è obbligatorio specificare lo scope `@samuelcarrubba`.
 
 ## Cosa include il template generato
 
